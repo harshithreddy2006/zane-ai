@@ -1,0 +1,9 @@
+# requirements.txt
+fastapi
+uvicorn[standard]
+pymongo
+pymupdf
+python-docx
+pyyaml
+tqdm
+requests
