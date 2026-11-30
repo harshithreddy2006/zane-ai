@@ -1,10 +1,6 @@
 ﻿services:
-  - type: web                     # Web service (exposes HTTP)
+  - type: web
     name: zane-ai-web
-    env: docker                    # Use Docker to build/run
-    dockerfilePath: Dockerfile     # Dockerfile location (root of repo)
+    env: docker
     ports:
-      - 10000                      # Render’s default HTTP port
-    # (Optional) environment variables you want at runtime
-    # envVars:
-    #   EXAMPLE_VAR: somevalue
+      - 10000
