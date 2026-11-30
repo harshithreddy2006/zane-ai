@@ -1,0 +1,17 @@
+# config.yaml
+
+model:
+  backend: "ollama"   # "ollama" or "llamacpp"
+  name: "phi3:3.8b"   # quantised model name available locally
+  temperature: 0.7
+  max_tokens: 1024
+
+mongodb:
+  uri: "mongodb://localhost:27017"
+  database: "zane_ai"
+
+redis:
+  host: "localhost"
+  port: 6379
+
+# Future settings can be added here (logging, security, etc.)
